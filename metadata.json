@@ -1,0 +1,6 @@
+{
+  "name": "SmartBudget AI",
+  "description": "SmartBudget AI: Personal Finance & Expense Tracker powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
